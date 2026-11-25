@@ -80,7 +80,7 @@ npm run dev
 
 **Abhay Patel**
 
-GitHub: https://github.com/patelabhay04
+GitHub: https://github.com/Abhaypatel0401
 
 ---
 
