@@ -68,7 +68,7 @@ OPENROUTER_API_KEY=
 ## 🚀 Run Locally
 
 ```bash
-git clone https://github.com/patelabhay04/SPOTT.git
+git clone https://github.com/Abhaypatel0401/SPOTT.git
 cd SPOTT
 npm install
 npm run dev
